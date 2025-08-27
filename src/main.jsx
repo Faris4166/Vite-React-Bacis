@@ -4,9 +4,11 @@ import './index.css'
 import App from './App.jsx'
 import Age from './Components/age.jsx'
 import Tale from './Components/Tale.jsx'
+import Header from './Components/Header.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <Header />
     <App />
     <Age />
     <Tale />
